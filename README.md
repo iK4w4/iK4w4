@@ -28,9 +28,9 @@ Every tool follows the same rules: **portable, offline-first, no accounts, no bl
 
 ## Minecraft
 
-- **[Hermes](https://github.com/iK4w4/Hermes)** — my first mod. Scrub the sky's time live with your keys — hold one and the sun and moon move with you, precise to the moment, on your screen only. On [Modrinth](https://modrinth.com/mod/hermes-ik4w4) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time).
+- **[Hermes](https://github.com/iK4w4/Hermes)** — scrub the sky's time live with your keys: hold one and the sun and moon move with you, precise to the moment, on your screen only. On [Modrinth](https://modrinth.com/mod/hermes-ik4w4) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time).
 - **Modpacks** on [Modrinth](https://modrinth.com/user/Amoiee) — VulkGod, Hypixel Skyblock - Vulkan, and Project Quality. Tuned by hand: one mod per job, no overlap, settings pre-done.
 
 ## Open source
 
-I use open source every day, so I give fixes back. A first PR landed in [rdr2-coop](https://github.com/BigCheeseThe3st/rdr2-coop), with SkyBlock mods next.
+I use open source every day, so I give fixes back to the projects I rely on — including the games and mods I play, like [rdr2-coop](https://github.com/BigCheeseThe3st/rdr2-coop).
