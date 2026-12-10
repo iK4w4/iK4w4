@@ -1,29 +1,36 @@
-# iK4w4
+<h1 align="center">iK4w4</h1>
 
-I make things for Windows and Minecraft: small portable apps, mods and modpacks. By day I shoot photos and video; the rest of the time I build the tools I couldn't find.
+<p align="center">
+I build small, portable Windows tools and Minecraft mods &amp; modpacks.<br>
+Photographer and videographer by day — the rest of the time I build the tools I couldn't find.
+</p>
 
-Everything I ship follows the same rules: portable, offline-first, no accounts, no bloat. If a tool needs an installer and a login to do one small job, I write my own instead.
+<p align="center">
+<a href="https://t.me/iK4w4">Telegram</a> ·
+<a href="https://www.youtube.com/@iK4w4">YouTube</a> ·
+<a href="https://t.me/AskKawaBot">Contact bot</a>
+</p>
+
+---
 
 ## Windows tools
 
-- [Pico](https://github.com/iK4w4/Pico) — a tiny portable browser. One exe, no installer.
-- [Folio](https://github.com/iK4w4/Folio) — portable notes. Plain Markdown files in a folder next to the exe, 100% offline.
-- [AetherVault](https://github.com/iK4w4/AetherVault) — a local-first password manager. Your vault is one encrypted file that never leaves your machine.
-- [Airo](https://github.com/iK4w4/Airo) — per-app internet control for Windows: limit, boost, or block any app's traffic. One exe.
-- [Klick](https://github.com/iK4w4/Klick) — a tiny portable auto clicker. Set it up once, it clicks for you.
-- [mpv-cinema](https://github.com/iK4w4/mpv-cinema) — my mpv setup for Windows: one folder, one click, done.
+Every tool follows the same rules: **portable, offline-first, no accounts, no bloat.** If a job needs an installer and a login, I write my own instead.
+
+| Tool | What it does |
+| --- | --- |
+| [Pico](https://github.com/iK4w4/Pico) | A tiny portable browser. One exe, no installer. |
+| [Folio](https://github.com/iK4w4/Folio) | Portable notes. Plain Markdown files beside the exe, 100% offline. |
+| [AetherVault](https://github.com/iK4w4/AetherVault) | Local-first password manager. One encrypted file, never leaves your machine. |
+| [Airo](https://github.com/iK4w4/Airo) | Per-app internet control: limit, boost, or block any app's traffic. |
+| [Klick](https://github.com/iK4w4/Klick) | A tiny portable auto clicker. Set it up once, it clicks for you. |
+| [mpv-cinema](https://github.com/iK4w4/mpv-cinema) | My mpv setup for Windows: one folder, one click, done. |
 
 ## Minecraft
 
-- [Hermes](https://github.com/iK4w4/Hermes) — my first mod. It changes the time of day on your screen only; the server and everyone else keep the real sky. On [Modrinth](https://modrinth.com/mod/hermes-ik4w4) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time).
-- Modpacks on [Modrinth](https://modrinth.com/user/Amoiee): VulkGod (Vulkan optimization), Hypixel Skyblock - Vulkan, and Project Quality (one pack for every Minecraft version). Every pack is tuned by hand: one mod per job, no overlap, settings pre-done.
-
-More is always in the works — new tools, new packs, whatever I end up needing next.
+- **[Hermes](https://github.com/iK4w4/Hermes)** — my first mod. Scrub the sky's time live with your keys — hold one and the sun and moon move with you, precise to the moment, on your screen only. On [Modrinth](https://modrinth.com/mod/hermes-ik4w4) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time).
+- **Modpacks** on [Modrinth](https://modrinth.com/user/Amoiee) — VulkGod, Hypixel Skyblock - Vulkan, and Project Quality. Tuned by hand: one mod per job, no overlap, settings pre-done.
 
 ## Open source
 
-I use open source every day, so I give fixes back to the projects I rely on. Right now that means the mods I play — a first PR landed in [rdr2-coop](https://github.com/BigCheeseThe3st/rdr2-coop), with SkyBlock mods next. If I run into a bug and I can fix it, I open the PR.
-
-## Find me
-
-Telegram: [t.me/iK4w4](https://t.me/iK4w4) · YouTube: [youtube.com/@iK4w4](https://www.youtube.com/@iK4w4) · Contact bot: [@AskKawaBot](https://t.me/AskKawaBot)
+I use open source every day, so I give fixes back. A first PR landed in [rdr2-coop](https://github.com/BigCheeseThe3st/rdr2-coop), with SkyBlock mods next.
