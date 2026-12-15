@@ -8,9 +8,9 @@ Photographer and videographer by day — the rest of the time I build the tools 
 </p>
 
 <p align="center">
-<a href="https://t.me/iK4w4">Telegram</a> ·
-<a href="https://www.youtube.com/@iK4w4">YouTube</a> ·
-<a href="https://t.me/AskKawaBot">Contact bot</a>
+  <a href="https://t.me/iK4w4"><img src="https://img.shields.io/badge/Telegram-@iK4w4-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://www.youtube.com/@iK4w4"><img src="https://img.shields.io/badge/YouTube-@iK4w4-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://t.me/AskKawaBot"><img src="https://img.shields.io/badge/Telegram_Bot-@AskKawaBot-26A5E4?logo=telegram&logoColor=white" alt="Telegram Bot"></a>
 </p>
 
 ---
