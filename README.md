@@ -15,12 +15,12 @@ Photographer and videographer by day — the rest of the time I build the tools 
 
 ## Windows tools
 
-Every tool follows the same rules: **portable, offline-first, no accounts, no bloat.** If a job needs an installer and a login, I write my own instead.
+Every tool follows the same rules: **portable, offline-first, no accounts, no bloat.** One exe, your files stay beside it, nothing phones home.
 
 | Tool | What it does |
 | --- | --- |
 | [Pico](https://github.com/iK4w4/Pico) | A tiny portable browser. One exe, no installer. |
-| [Folio](https://github.com/iK4w4/Folio) | Portable notes. Plain Markdown files beside the exe, 100% offline. |
+| [Folio](https://github.com/iK4w4/Folio) | Portable notes. Plain Markdown files beside the exe, fully offline. |
 | [AetherVault](https://github.com/iK4w4/AetherVault) | Local-first password manager. One encrypted file, never leaves your machine. |
 | [Airo](https://github.com/iK4w4/Airo) | Per-app internet control: limit, boost, or block any app's traffic. |
 | [Klick](https://github.com/iK4w4/Klick) | A tiny portable auto clicker. Set it up once, it clicks for you. |
@@ -31,6 +31,8 @@ Every tool follows the same rules: **portable, offline-first, no accounts, no bl
 - **[Hermes](https://github.com/iK4w4/Hermes)** — scrub the sky's time live with your keys: hold one and the sun and moon move with you, precise to the moment, on your screen only. On [Modrinth](https://modrinth.com/mod/hermes-ik4w4) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time).
 - **Modpacks** on [Modrinth](https://modrinth.com/user/Amoiee) — VulkGod, Hypixel Skyblock - Vulkan, and Project Quality. Tuned by hand: one mod per job, no overlap, settings pre-done.
 
-## Open source
+---
 
-I use open source every day, so I give fixes back to the projects I rely on — including the games and mods I play, like [rdr2-coop](https://github.com/BigCheeseThe3st/rdr2-coop).
+<p align="center">
+Support: <a href="https://t.me/AskKawaBot">@AskKawaBot</a>
+</p>
