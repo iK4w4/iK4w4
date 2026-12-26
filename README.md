@@ -7,7 +7,7 @@
 <p align="center">
 <strong>Markdown notes · Offline password manager · Lightweight browser</strong><br>
 <strong>Auto clicker · Power modes · Network control</strong><br>
-<sub>One portable exe. No installer. No account. No cloud. Free and open source.</sub>
+<sub>One portable exe. No installer. No account. No cloud. Free to use.</sub>
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@ Offline password manager for Windows. Argon2id and XChaCha20-Poly1305 encryption
 <tr>
 <td width="50%" valign="top">
 
-### [Pico](https://github.com/iK4w4/Pico) · [0.45.0](https://github.com/iK4w4/Pico/releases)
+### [Pico](https://github.com/iK4w4/Pico) · [0.45.1](https://github.com/iK4w4/Pico/releases)
 
 Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry at all.
 
@@ -101,7 +101,7 @@ Per-app network control for Windows. See what uses your internet connection, the
 <tr>
 <td valign="top"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
 <td valign="top">Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Pico/releases">0.45.0</a></td>
+<td align="center" valign="top"><a href="https://github.com/iK4w4/Pico/releases">0.45.1</a></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
@@ -164,7 +164,7 @@ Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per
 <tr>
 <td valign="top"><strong>Project Legacy</strong></td>
 <td valign="top">Balanced client-side pack for Forge 1.8.9: better FPS, cleaner looks, and sharper combat feel.</td>
-<td align="center" valign="top"><a href="https://modrinth.com/modpack/project-legacy">Modrinth</a></td>
+<td align="center" valign="top">—</td>
 <td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></td>
 </tr>
 <tr>
@@ -174,7 +174,7 @@ Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per
 <td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong></td>
+<td valign="top"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · 0.2.0</td>
 <td valign="top">Mod to scrub the sky's time live with your keys, precise to the moment, on your screen only.</td>
 <td align="center" valign="top">—</td>
 <td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
