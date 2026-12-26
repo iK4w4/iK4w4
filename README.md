@@ -20,16 +20,16 @@ Creator by day — the rest of the time I build the tools I could not find.
 
 Every app follows the same rules: **portable, offline-first, no accounts, no telemetry, no bloat.** One exe, your files stay beside it, nothing phones home.
 
-| App | What it does | Download |
+| App | What it does | Version |
 | --- | --- | --- |
-| [Folio](https://github.com/iK4w4/Folio) | Portable Markdown notes app for Windows. Plain .md files beside the exe, instant autosave, folders, search, live preview, fully offline. | [Download Folio](https://github.com/iK4w4/Folio/releases) |
-| [AetherVault](https://github.com/iK4w4/AetherVault) | Offline password manager for Windows. Argon2id and XChaCha20-Poly1305 encryption, TOTP authenticator codes, password generator, vault health audit, one encrypted file on your device. | [Download AetherVault](https://github.com/iK4w4/AetherVault/releases) |
-| [Pico](https://github.com/iK4w4/Pico) | Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, no telemetry. | [Download Pico](https://github.com/iK4w4/Pico/releases) |
-| [Airo](https://github.com/iK4w4/Airo) | Per-app network control for Windows. See what uses your internet connection, then boost, limit, block, or stop any app. | [Download Airo](https://github.com/iK4w4/Airo/releases) |
-| [Klick](https://github.com/iK4w4/Klick) | Auto clicker for Windows. Precise click timing, human-like randomization, saved click positions, global emergency stop. | [Download Klick](https://github.com/iK4w4/Klick/releases) |
-| [AetherMode](https://github.com/iK4w4/AetherMode) | Power mode switcher for Windows laptops, desktops, and handhelds. Maximum and Efficient modes in one switch, with verified apply, backup, and rollback. | [Download AetherMode](https://github.com/iK4w4/AetherMode/releases) |
-| [Calcia](https://github.com/iK4w4/Calcia) | Dental practice management software for Windows. Patient records, appointments, and clinic workflow in one portable app. | [Download Calcia](https://github.com/iK4w4/Calcia/releases) |
-| [mpv-cinema](https://github.com/iK4w4/mpv-cinema) | mpv media player setup for movies, series, and anime on Windows. Speech waveform, upscalers on keys, easy installer. | [Download mpv-cinema](https://github.com/iK4w4/mpv-cinema/releases) |
+| [Folio](https://github.com/iK4w4/Folio) | Portable Markdown notes app for Windows. Plain .md files beside the exe, instant autosave, folders, search, live preview, fully offline. | [2.3.3](https://github.com/iK4w4/Folio/releases) |
+| [AetherVault](https://github.com/iK4w4/AetherVault) | Offline password manager for Windows. Argon2id and XChaCha20-Poly1305 encryption, TOTP authenticator codes, password generator, vault health audit, one encrypted file on your device. | [2.3.2](https://github.com/iK4w4/AetherVault/releases) |
+| [Pico](https://github.com/iK4w4/Pico) | Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, no telemetry. | [0.45.0](https://github.com/iK4w4/Pico/releases) |
+| [Airo](https://github.com/iK4w4/Airo) | Per-app network control for Windows. See what uses your internet connection, then boost, limit, block, or stop any app. | [0.5.0](https://github.com/iK4w4/Airo/releases) |
+| [Klick](https://github.com/iK4w4/Klick) | Auto clicker for Windows. Precise click timing, human-like randomization, saved click positions, global emergency stop. | [0.4.4](https://github.com/iK4w4/Klick/releases) |
+| [AetherMode](https://github.com/iK4w4/AetherMode) | Power mode switcher for Windows laptops, desktops, and handhelds. Maximum and Efficient modes in one switch, with verified apply, backup, and rollback. | [0.3.4](https://github.com/iK4w4/AetherMode/releases) |
+| [Calcia](https://github.com/iK4w4/Calcia) | Dental practice management software for Windows. Patient records, appointments, and clinic workflow in one portable app. | [0.3.0](https://github.com/iK4w4/Calcia/releases) |
+| [mpv-cinema](https://github.com/iK4w4/mpv-cinema) | mpv media player setup for movies, series, and anime on Windows. Speech waveform, upscalers on keys, easy installer. | [0.2.3](https://github.com/iK4w4/mpv-cinema/releases) |
 
 ## Minecraft mods and modpacks
 
