@@ -92,28 +92,18 @@ Per-app network control for Windows. See what uses your internet connection, the
 
 ## Minecraft mods and modpacks
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per job, no overlap, settings pre-done.
 
-### [Hermes](https://github.com/iK4w4/Hermes)
+| Pack | What it is | Modrinth | CurseForge |
+| --- | --- | --- | --- |
+| **VulkGod** | Super lightweight optimization pack on Minecraft's built-in Vulkan renderer | [Modrinth](https://modrinth.com/modpack/vulkgod) | [CurseForge](https://www.curseforge.com/minecraft/modpacks/vulkgod) |
+| **Project Quality** | Client-side quality pack: shaders, textures, visual mods, full performance stack, pre-configured | [Modrinth](https://modrinth.com/modpack/project-quality) | [CurseForge](https://www.curseforge.com/minecraft/modpacks/project-quality-plus) |
+| **Hypixel Skyblock - Vulkan** | SkyBlock pack on the built-in Vulkan renderer, with shader editions | [Modrinth](https://modrinth.com/modpack/hypixel-skyblock-vulkan) | — |
+| **Project Legacy** | Balanced client-side pack for Forge 1.8.9: better FPS, looks, and combat feel | [Modrinth](https://modrinth.com/modpack/project-legacy) | [CurseForge](https://www.curseforge.com/minecraft/modpacks/project-legacy-plus) |
+| **Project Relic** | Balanced client-side pack for Forge 1.12.2: better FPS, looks, and combat feel | — | [CurseForge](https://www.curseforge.com/minecraft/modpacks/project-relic-plus) |
+| **[Hermes](https://github.com/iK4w4/Hermes)** | Mod to scrub the sky's time live with your keys, on your screen only | — | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time) |
 
-Minecraft mod to scrub the sky's time live with your keys. Hold one and the sun and moon move with you, precise to the moment, on your screen only.
-
-[Modrinth](https://modrinth.com/mod/hermes-ik4w4) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/hermes-time)
-
-</td>
-<td width="50%" valign="top">
-
-### [Modpacks on Modrinth](https://modrinth.com/user/Amoiee)
-
-Project Quality, VulkGod, and Hypixel Skyblock - Vulkan. Tuned by hand: one mod per job, no overlap, settings pre-done.
-
-<sub>`fabric` · `neoforge` · `forge` · `shaders`</sub>
-
-</td>
-</tr>
-</table>
+<sub>All packs: [Modrinth @iK4w4](https://modrinth.com/user/iK4w4) · `fabric` · `neoforge` · `forge` · `shaders`</sub>
 
 ---
 
