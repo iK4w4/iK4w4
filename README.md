@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/iK4w4"><img src="https://img.shields.io/badge/Telegram-@iK4w4-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="iK4w4 on Telegram"></a>
-  <a href="https://www.youtube.com/@iK4w4"><img src="https://img.shields.io/badge/YouTube-@iK4w4-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="iK4w4 on YouTube"></a>
-  <a href="https://t.me/AskKawaBot"><img src="https://img.shields.io/badge/Support-@AskKawaBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Support on Telegram at AskKawaBot"></a>
+  <a href="https://t.me/iK4w4"><img align="absmiddle" src="https://flat.badgen.net/badge/Telegram/%40iK4w4/26A5E4?icon=telegram&amp;scale=1.3" alt="iK4w4 on Telegram"></a>
+  <a href="https://www.youtube.com/@iK4w4"><img align="absmiddle" src="https://flat.badgen.net/badge/YouTube/%40iK4w4/FF0000?icon=youtube&amp;scale=1.3" alt="iK4w4 on YouTube"></a>
+  <a href="https://t.me/AskKawaBot"><img align="absmiddle" src="https://flat.badgen.net/badge/Support/%40AskKawaBot/26A5E4?icon=telegram&amp;scale=1.3" alt="Support on Telegram at AskKawaBot"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/Portable-One_exe-8b5cf6?style=flat-square" alt="Portable, one exe">
-  <img src="https://img.shields.io/badge/Offline--first-No_cloud-22c55e?style=flat-square" alt="Offline first, no cloud">
-  <img src="https://img.shields.io/badge/No_telemetry-Ever-ef4444?style=flat-square" alt="No telemetry">
+  <img align="absmiddle" src="https://flat.badgen.net/badge/icon/Rust?icon=rust&amp;label=&amp;color=000000" alt="Rust">
+  <img align="absmiddle" src="https://flat.badgen.net/badge/icon/Windows?icon=windows&amp;label=&amp;color=0078D4" alt="Windows">
+  <img align="absmiddle" src="https://flat.badgen.net/badge/Portable/One%20exe/8b5cf6" alt="Portable, one exe">
+  <img align="absmiddle" src="https://flat.badgen.net/badge/Offline-first/No%20cloud/22c55e" alt="Offline first, no cloud">
+  <img align="absmiddle" src="https://flat.badgen.net/badge/No%20telemetry/Ever/ef4444" alt="No telemetry">
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 <tr>
 <td width="50%" valign="top">
 
-### [Folio](https://github.com/iK4w4/Folio) · <a href="https://github.com/iK4w4/Folio/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Folio?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Folio latest release"></a>
+### [Folio](https://github.com/iK4w4/Folio) · <a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a>
 
 Portable Markdown notes app for Windows. Plain `.md` files beside the exe, autosave, folders, search, live preview, fully offline.
 
@@ -48,7 +48,7 @@ Portable Markdown notes app for Windows. Plain `.md` files beside the exe, autos
 </td>
 <td width="50%" valign="top">
 
-### [AetherVault](https://github.com/iK4w4/AetherVault) · <a href="https://github.com/iK4w4/AetherVault/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherVault?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherVault latest release"></a>
+### [AetherVault](https://github.com/iK4w4/AetherVault) · <a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a>
 
 Offline password manager for Windows. Argon2id and XChaCha20-Poly1305 encryption, TOTP codes, password generator, vault health audit.
 
@@ -59,7 +59,7 @@ Offline password manager for Windows. Argon2id and XChaCha20-Poly1305 encryption
 <tr>
 <td width="50%" valign="top">
 
-### [Pico](https://github.com/iK4w4/Pico) · <a href="https://github.com/iK4w4/Pico/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Pico?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Pico latest release"></a>
+### [Pico](https://github.com/iK4w4/Pico) · <a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a>
 
 Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry at all.
 
@@ -68,7 +68,7 @@ Lightweight portable web browser for Windows. Fast startup, ad blocking built in
 </td>
 <td width="50%" valign="top">
 
-### [Airo](https://github.com/iK4w4/Airo) · <a href="https://github.com/iK4w4/Airo/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Airo?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Airo latest release"></a>
+### [Airo](https://github.com/iK4w4/Airo) · <a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a>
 
 Per-app network control for Windows. See what uses your internet connection, then boost, limit, block, or stop any app fast.
 
@@ -91,42 +91,42 @@ Per-app network control for Windows. See what uses your internet connection, the
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Folio">Folio</a></td>
 <td valign="middle">Portable Markdown notes app for Windows. Plain .md files, instant autosave, folders, search, live preview, fully offline.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Folio?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Folio latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></td>
 <td valign="middle">Offline password manager for Windows. Argon2id and XChaCha20-Poly1305, TOTP codes, generator, vault health audit, one file.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherVault?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherVault latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
 <td valign="middle">Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Pico?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Pico latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
 <td valign="middle">Per-app network control for Windows. See what uses your connection, then boost, limit, block, or stop any app in seconds.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Airo?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Airo latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Klick">Klick</a></td>
 <td valign="middle">Auto clicker for Windows. Precise click timing, human-like randomization, saved click positions, global emergency stop.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Klick?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Klick latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Klick?label=&amp;color=8b5cf6&amp;cache=3600" alt="Klick latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/AetherMode">AetherMode</a></td>
 <td valign="middle">Power mode switcher for Windows laptops and desktops. Maximum and Efficient in one switch, verified apply, backup, rollback.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherMode?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherMode latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherMode?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherMode latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Calcia">Calcia</a></td>
 <td valign="middle">Dental practice management software for Windows. Patient records, appointments, and clinic workflow in one portable app.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Calcia?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Calcia latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Calcia?label=&amp;color=8b5cf6&amp;cache=3600" alt="Calcia latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/mpv-cinema">mpv-cinema</a></td>
 <td valign="middle">mpv media player setup for movies, series, and anime on Windows. Speech waveform, upscalers on keys, and easy installer.</td>
-<td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img src="https://img.shields.io/github/v/release/iK4w4/mpv-cinema?sort=semver&style=flat-square&label=&color=8b5cf6" alt="mpv-cinema latest release"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/mpv-cinema?label=&amp;color=8b5cf6&amp;cache=3600" alt="mpv-cinema latest release"></a></td>
 </tr>
 </table>
 
@@ -174,7 +174,7 @@ Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per
 <td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="middle"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Hermes?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Hermes latest release"></a></td>
+<td valign="middle"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Hermes?label=&amp;color=8b5cf6&amp;cache=3600" alt="Hermes latest release"></a></td>
 <td valign="middle">Mod to scrub the sky's time live with your keys, precise to the moment, on your screen only.</td>
 <td align="center" valign="middle">—</td>
 <td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
