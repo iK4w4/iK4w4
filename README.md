@@ -131,50 +131,50 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 ## Minecraft mods and modpacks
 
-Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per job, no overlap, settings pre-done.
+<p align="center">Modpacks and mods on <strong>Modrinth</strong> and <strong>CurseForge</strong>. Tuned by hand: one mod per job, no overlap, settings pre-done.</p>
 
 <table width="100%">
 <tr>
-<th align="center" valign="middle" width="24%">Pack</th>
-<th align="center" valign="middle" width="44%">What it is</th>
-<th align="center" valign="middle" width="16%">Modrinth</th>
-<th align="center" valign="middle" width="16%">CurseForge</th>
+<th align="center" valign="middle" width="28%"><p align="center">Pack</p></th>
+<th align="center" valign="middle" width="40%"><p align="center">What it is</p></th>
+<th align="center" valign="middle" width="16%"><p align="center">Modrinth</p></th>
+<th align="center" valign="middle" width="16%"><p align="center">CurseForge</p></th>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong>VulkGod</strong></td>
-<td align="center" valign="middle">Lightweight Vulkan optimization pack, pre-tuned.</td>
-<td align="center" valign="middle"><a href="https://modrinth.com/modpack/vulkgod">Modrinth</a></td>
-<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/vulkgod">CurseForge</a></td>
+<td align="center" valign="middle"><p align="center"><strong>VulkGod</strong></p></td>
+<td align="center" valign="middle"><p align="center">Lightweight Vulkan optimization, pre-tuned.</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://modrinth.com/modpack/vulkgod">Modrinth</a></p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/vulkgod">CurseForge</a></p></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong>Project Quality</strong></td>
-<td align="center" valign="middle">Shaders, textures, visual + performance mods, pre-configured.</td>
-<td align="center" valign="middle"><a href="https://modrinth.com/modpack/project-quality">Modrinth</a></td>
-<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-quality-plus">CurseForge</a></td>
+<td align="center" valign="middle"><p align="center"><strong>Project Quality</strong></p></td>
+<td align="center" valign="middle"><p align="center">Shaders + textures, visual and performance.</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://modrinth.com/modpack/project-quality">Modrinth</a></p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-quality-plus">CurseForge</a></p></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong>Hypixel Skyblock - Vulkan</strong></td>
-<td align="center" valign="middle">SkyBlock Vulkan pack, shader editions, tuned settings.</td>
-<td align="center" valign="middle"><a href="https://modrinth.com/modpack/hypixel-skyblock-vulkan">Modrinth</a></td>
-<td align="center" valign="middle">—</td>
+<td align="center" valign="middle"><p align="center"><strong>Hypixel Skyblock - Vulkan</strong></p></td>
+<td align="center" valign="middle"><p align="center">SkyBlock Vulkan, shader editions, tuned.</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong>Project Legacy</strong></td>
-<td align="center" valign="middle">Forge 1.8.9 pack: FPS, cleaner looks, sharper combat.</td>
-<td align="center" valign="middle">—</td>
-<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></td>
+<td align="center" valign="middle"><p align="center"><strong>Project Legacy</strong></p></td>
+<td align="center" valign="middle"><p align="center">Forge 1.8.9: FPS, looks, sharper combat.</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></p></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong>Project Relic</strong></td>
-<td align="center" valign="middle">Forge 1.12.2 pack: FPS, cleaner looks, sharper combat.</td>
-<td align="center" valign="middle">—</td>
-<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></td>
+<td align="center" valign="middle"><p align="center"><strong>Project Relic</strong></p></td>
+<td align="center" valign="middle"><p align="center">Forge 1.12.2: FPS, looks, sharper combat.</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></p></td>
 </tr>
 <tr>
-<td align="center" valign="middle"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Hermes?label=&amp;color=8b5cf6&amp;cache=3600" alt="Hermes latest release"></a></td>
-<td align="center" valign="middle">Scrub sky time live with keys, screen only.<br><img src="assets/lang-hermes.svg" width="300" alt="Hermes languages: Java 100%"></td>
-<td align="center" valign="middle">—</td>
-<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
+<td align="center" valign="middle"><p align="center"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> &middot; <a href="https://github.com/iK4w4/Hermes/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Hermes?label=&amp;color=8b5cf6&amp;cache=3600" alt="Hermes latest release"></a></p></td>
+<td align="center" valign="middle"><p align="center">Scrub sky time live with keys, screen only.</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></p></td>
 </tr>
 </table>
 
