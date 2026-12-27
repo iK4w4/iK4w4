@@ -40,13 +40,11 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Folio">Folio</a></strong> &middot; <a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a></p>
 <p align="center">Portable Markdown notes, plain <code>.md</code> files.<br>Autosave, search, live preview, offline.</p>
-<p align="center"><img src="assets/lang-folio.svg" width="100%" alt="Folio languages: Rust 100%"></p>
 <p align="center"><sub><code>notes</code> &middot; <code>markdown</code> &middot; <code>offline</code></sub></p>
 </td>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></strong> &middot; <a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a></p>
 <p align="center">Offline password manager, strong encryption.<br>TOTP, generator, vault health audit.</p>
-<p align="center"><img src="assets/lang-aethervault.svg" width="100%" alt="AetherVault languages: Rust 100%"></p>
 <p align="center"><sub><code>passwords</code> &middot; <code>totp</code> &middot; <code>offline</code></sub></p>
 </td>
 </tr>
@@ -54,13 +52,11 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Pico">Pico</a></strong> &middot; <a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a></p>
 <p align="center">Lightweight browser, fast startup.<br>Ad blocking built in, no account, no telemetry.</p>
-<p align="center"><img src="assets/lang-pico.svg" width="100%" alt="Pico languages: Rust 92.5%, HTML 5.8%, JavaScript 0.8%, Pawn 0.7%, CSS 0.2%"></p>
 <p align="center"><sub><code>browser</code> &middot; <code>ad-blocking</code> &middot; <code>portable</code></sub></p>
 </td>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Airo">Airo</a></strong> &middot; <a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a></p>
 <p align="center">Per-app network control for Windows.<br>Boost, limit, block, or stop any app.</p>
-<p align="center"><img src="assets/lang-airo.svg" width="100%" alt="Airo languages: Rust 100%"></p>
 <p align="center"><sub><code>network</code> &middot; <code>bandwidth</code> &middot; <code>per-app</code></sub></p>
 </td>
 </tr>
