@@ -43,7 +43,8 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 Portable Markdown notes. Plain `.md` files, autosave, search, live preview.
 
-<sub>Rust 100% · `notes` · `markdown` · `offline`</sub>
+<img src="assets/lang-folio.svg" width="260" alt="Folio languages: Rust 100%"><br>
+<sub>`notes` · `markdown` · `offline`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +53,8 @@ Portable Markdown notes. Plain `.md` files, autosave, search, live preview.
 
 Offline password manager. Strong encryption, TOTP, generator, health audit.
 
-<sub>Rust 100% · `passwords` · `totp` · `offline`</sub>
+<img src="assets/lang-aethervault.svg" width="260" alt="AetherVault languages: Rust 100%"><br>
+<sub>`passwords` · `totp` · `offline`</sub>
 
 </td>
 </tr>
@@ -63,7 +65,7 @@ Offline password manager. Strong encryption, TOTP, generator, health audit.
 
 Lightweight browser. Fast startup, ad blocking, no account, no telemetry.
 
-<sub>Rust 92.5% · HTML 5.8% · JavaScript 0.8% · Pawn 0.7% · CSS 0.2%</sub>
+<img src="assets/lang-pico.svg" width="260" alt="Pico languages: Rust 92.5%, HTML 5.8%, JavaScript 0.8%, Pawn 0.7%, CSS 0.2%">
 
 </td>
 <td width="50%" valign="top">
@@ -72,7 +74,8 @@ Lightweight browser. Fast startup, ad blocking, no account, no telemetry.
 
 Per-app network control. Boost, limit, block, or stop any app.
 
-<sub>Rust 100% · `network` · `bandwidth` · `per-app`</sub>
+<img src="assets/lang-airo.svg" width="260" alt="Airo languages: Rust 100%"><br>
+<sub>`network` · `bandwidth` · `per-app`</sub>
 
 </td>
 </tr>
@@ -85,56 +88,56 @@ Per-app network control. Boost, limit, block, or stop any app.
 <table width="100%">
 <tr>
 <th align="left" valign="middle" width="16%">App</th>
-<th align="left" valign="middle" width="40%">What it does</th>
-<th align="center" valign="middle" width="28%">Languages</th>
+<th align="left" valign="middle" width="38%">What it does</th>
+<th align="center" valign="middle" width="30%">Languages</th>
 <th align="center" valign="middle" width="16%">Version</th>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Folio">Folio</a></td>
 <td valign="middle">Portable Markdown notes, fully offline.</td>
-<td align="center" valign="middle">Rust 100%</td>
+<td align="center" valign="middle"><img src="assets/lang-folio.svg" width="260" alt="Folio languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></td>
 <td valign="middle">Offline password manager + TOTP.</td>
-<td align="center" valign="middle">Rust 100%</td>
+<td align="center" valign="middle"><img src="assets/lang-aethervault.svg" width="260" alt="AetherVault languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
 <td valign="middle">Lightweight browser, ad blocking built in.</td>
-<td align="center" valign="middle">Rust 92.5% · HTML 5.8% · JavaScript 0.8% · Pawn 0.7% · CSS 0.2%</td>
+<td align="center" valign="middle"><img src="assets/lang-pico.svg" width="260" alt="Pico languages: Rust 92.5%, HTML 5.8%, JavaScript 0.8%, Pawn 0.7%, CSS 0.2%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
 <td valign="middle">Per-app network control.</td>
-<td align="center" valign="middle">Rust 100%</td>
+<td align="center" valign="middle"><img src="assets/lang-airo.svg" width="260" alt="Airo languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Klick">Klick</a></td>
 <td valign="middle">Precise auto clicker, emergency stop.</td>
-<td align="center" valign="middle">Rust 100%</td>
+<td align="center" valign="middle"><img src="assets/lang-klick.svg" width="260" alt="Klick languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Klick?label=&amp;color=8b5cf6&amp;cache=3600" alt="Klick latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/AetherMode">AetherMode</a></td>
 <td valign="middle">One-switch power modes, verified apply.</td>
-<td align="center" valign="middle">Rust 100%</td>
+<td align="center" valign="middle"><img src="assets/lang-aethermode.svg" width="260" alt="AetherMode languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherMode?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherMode latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/Calcia">Calcia</a></td>
 <td valign="middle">Dental clinic management.</td>
-<td align="center" valign="middle">Private source</td>
+<td align="center" valign="middle"><img src="assets/lang-calcia.svg" width="260" alt="Calcia: private source"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Calcia?label=&amp;color=8b5cf6&amp;cache=3600" alt="Calcia latest release"></a></td>
 </tr>
 <tr>
 <td valign="middle"><a href="https://github.com/iK4w4/mpv-cinema">mpv-cinema</a></td>
 <td valign="middle">mpv setup for movies, series, anime.</td>
-<td align="center" valign="middle">Lua 42.8% · GLSL 40.6% · C 13.2% · Batchfile 3.5%</td>
+<td align="center" valign="middle"><img src="assets/lang-mpv-cinema.svg" width="260" alt="mpv-cinema languages: Lua 42.8%, GLSL 40.6%, C 13.2%, Batchfile 3.5%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/mpv-cinema?label=&amp;color=8b5cf6&amp;cache=3600" alt="mpv-cinema latest release"></a></td>
 </tr>
 </table>
@@ -184,7 +187,7 @@ Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per
 </tr>
 <tr>
 <td valign="middle"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Hermes?label=&amp;color=8b5cf6&amp;cache=3600" alt="Hermes latest release"></a></td>
-<td valign="middle">Scrub sky time live with keys, screen only. Java 100%.</td>
+<td valign="middle">Scrub sky time live with keys, screen only.<br><img src="assets/lang-hermes.svg" width="260" alt="Hermes languages: Java 100%"></td>
 <td align="center" valign="middle">—</td>
 <td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
 </tr>
