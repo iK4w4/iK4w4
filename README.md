@@ -35,28 +35,28 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 ## Featured apps
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Folio">Folio</a></strong> &middot; <a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a></p>
-<p align="center">Portable Markdown notes, plain <code>.md</code> files.<br>Autosave, search, live preview, offline.</p>
+<p align="center">Portable Markdown notes in plain <code>.md</code> files, with autosave, search and live preview, fully offline.</p>
 <p align="center"><sub><code>notes</code> &middot; <code>markdown</code> &middot; <code>offline</code></sub></p>
 </td>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></strong> &middot; <a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a></p>
-<p align="center">Offline password manager, strong encryption.<br>TOTP, generator, vault health audit.</p>
+<p align="center">Offline password manager with strong encryption, TOTP codes, a generator and a vault health audit.</p>
 <p align="center"><sub><code>passwords</code> &middot; <code>totp</code> &middot; <code>offline</code></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Pico">Pico</a></strong> &middot; <a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a></p>
-<p align="center">Lightweight browser, fast startup.<br>Ad blocking built in, no account, no telemetry.</p>
+<p align="center">Lightweight portable browser with fast startup and ad blocking built in. No account, no telemetry.</p>
 <p align="center"><sub><code>browser</code> &middot; <code>ad-blocking</code> &middot; <code>portable</code></sub></p>
 </td>
 <td width="50%" valign="top" align="center">
 <p align="center"><strong><a href="https://github.com/iK4w4/Airo">Airo</a></strong> &middot; <a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a></p>
-<p align="center">Per-app network control for Windows.<br>Boost, limit, block, or stop any app.</p>
+<p align="center">Per-app network control for Windows. See every connection, then boost, limit, block or stop any app.</p>
 <p align="center"><sub><code>network</code> &middot; <code>bandwidth</code> &middot; <code>per-app</code></sub></p>
 </td>
 </tr>
@@ -66,7 +66,7 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 ## All portable Windows apps
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <th align="center" valign="middle" width="16%">App</th>
 <th align="center" valign="middle" width="34%">What it does</th>
@@ -75,49 +75,49 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio">Folio</a></td>
-<td align="center" valign="middle">Portable Markdown notes, fully offline.</td>
+<td align="center" valign="middle">Portable Markdown notes, autosave, live preview, fully offline.</td>
 <td align="center" valign="middle"><img src="assets/lang-folio.svg" width="100%" alt="Folio languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Folio?label=&amp;color=8b5cf6&amp;cache=3600" alt="Folio latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></td>
-<td align="center" valign="middle">Offline password manager + TOTP.</td>
+<td align="center" valign="middle">Offline password manager, TOTP, generator, health audit.</td>
 <td align="center" valign="middle"><img src="assets/lang-aethervault.svg" width="100%" alt="AetherVault languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherVault?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherVault latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
-<td align="center" valign="middle">Lightweight browser, ad blocking built in.</td>
+<td align="center" valign="middle">Lightweight browser, fast startup, ad blocking built in.</td>
 <td align="center" valign="middle"><img src="assets/lang-pico.svg" width="100%" alt="Pico languages: Rust 92.5%, HTML 5.8%, JavaScript 0.8%, Pawn 0.7%, CSS 0.2%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Pico?label=&amp;color=8b5cf6&amp;cache=3600" alt="Pico latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
-<td align="center" valign="middle">Per-app network control.</td>
+<td align="center" valign="middle">Per-app network control: boost, limit, block, stop.</td>
 <td align="center" valign="middle"><img src="assets/lang-airo.svg" width="100%" alt="Airo languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Airo?label=&amp;color=8b5cf6&amp;cache=3600" alt="Airo latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick">Klick</a></td>
-<td align="center" valign="middle">Precise auto clicker, emergency stop.</td>
+<td align="center" valign="middle">Precise auto clicker, human-like timing, emergency stop.</td>
 <td align="center" valign="middle"><img src="assets/lang-klick.svg" width="100%" alt="Klick languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Klick?label=&amp;color=8b5cf6&amp;cache=3600" alt="Klick latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode">AetherMode</a></td>
-<td align="center" valign="middle">One-switch power modes, verified apply.</td>
+<td align="center" valign="middle">One-switch power modes, verified apply, rollback.</td>
 <td align="center" valign="middle"><img src="assets/lang-aethermode.svg" width="100%" alt="AetherMode languages: Rust 100%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/AetherMode?label=&amp;color=8b5cf6&amp;cache=3600" alt="AetherMode latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia">Calcia</a></td>
-<td align="center" valign="middle">Dental clinic management.</td>
+<td align="center" valign="middle">Dental clinic management, records and appointments.</td>
 <td align="center" valign="middle"><img src="assets/lang-calcia.svg" width="100%" alt="Calcia: private source"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/Calcia?label=&amp;color=8b5cf6&amp;cache=3600" alt="Calcia latest release"></a></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema">mpv-cinema</a></td>
-<td align="center" valign="middle">mpv setup for movies, series, anime.</td>
+<td align="center" valign="middle">mpv setup for movies, series and anime, easy installer.</td>
 <td align="center" valign="middle"><img src="assets/lang-mpv-cinema.svg" width="100%" alt="mpv-cinema languages: Lua 42.8%, GLSL 40.6%, C 13.2%, Batchfile 3.5%"></td>
 <td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img align="absmiddle" src="https://flat.badgen.net/github/tag/iK4w4/mpv-cinema?label=&amp;color=8b5cf6&amp;cache=3600" alt="mpv-cinema latest release"></a></td>
 </tr>
@@ -129,7 +129,7 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 <p align="center">Modpacks and mods on <strong>Modrinth</strong> and <strong>CurseForge</strong>. Tuned by hand: one mod per job, no overlap, settings pre-done.</p>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <th align="center" valign="middle" width="28%"><p align="center">Pack</p></th>
 <th align="center" valign="middle" width="40%"><p align="center">What it is</p></th>
@@ -138,31 +138,31 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 </tr>
 <tr>
 <td align="center" valign="middle"><p align="center"><strong>VulkGod</strong></p></td>
-<td align="center" valign="middle"><p align="center">Lightweight Vulkan optimization, pre-tuned.</p></td>
+<td align="center" valign="middle"><p align="center">Lightweight Vulkan optimization pack, pre-tuned for FPS.</p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://modrinth.com/modpack/vulkgod">Modrinth</a></p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/vulkgod">CurseForge</a></p></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><p align="center"><strong>Project Quality</strong></p></td>
-<td align="center" valign="middle"><p align="center">Shaders + textures, visual and performance.</p></td>
+<td align="center" valign="middle"><p align="center">Shaders, textures, visual + performance, pre-configured.</p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://modrinth.com/modpack/project-quality">Modrinth</a></p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-quality-plus">CurseForge</a></p></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><p align="center"><strong>Hypixel Skyblock - Vulkan</strong></p></td>
-<td align="center" valign="middle"><p align="center">SkyBlock Vulkan, shader editions, tuned.</p></td>
-<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center">SkyBlock Vulkan pack, shader editions, tuned settings.</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://modrinth.com/modpack/hypixel-skyblock-vulkan">Modrinth</a></p></td>
 <td align="center" valign="middle"><p align="center">—</p></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><p align="center"><strong>Project Legacy</strong></p></td>
-<td align="center" valign="middle"><p align="center">Forge 1.8.9: FPS, looks, sharper combat.</p></td>
+<td align="center" valign="middle"><p align="center">Forge 1.8.9 pack: FPS, cleaner looks, sharper combat.</p></td>
 <td align="center" valign="middle"><p align="center">—</p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></p></td>
 </tr>
 <tr>
 <td align="center" valign="middle"><p align="center"><strong>Project Relic</strong></p></td>
-<td align="center" valign="middle"><p align="center">Forge 1.12.2: FPS, looks, sharper combat.</p></td>
+<td align="center" valign="middle"><p align="center">Forge 1.12.2 pack: FPS, cleaner looks, sharper combat.</p></td>
 <td align="center" valign="middle"><p align="center">—</p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></p></td>
 </tr>
@@ -182,18 +182,18 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 ## How I build
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="50%" valign="middle" align="center">
 
 **Portable first**<br>
-One exe, no installer, no setup. Delete the folder and it is gone.
+One portable exe, no installer and no setup wizard. Delete the folder and it is completely gone.
 
 </td>
 <td width="50%" valign="middle" align="center">
 
 **Offline first**<br>
-Your data stays on your machine, in plain files you can see.
+Your data stays on your own machine, in plain files you can open, copy and back up yourself.
 
 </td>
 </tr>
@@ -201,13 +201,13 @@ Your data stays on your machine, in plain files you can see.
 <td width="50%" valign="middle" align="center">
 
 **No telemetry**<br>
-Nothing phones home, ever. No accounts and no cloud, by design.
+Nothing phones home, ever. No accounts, no cloud and no tracking, by design from the start.
 
 </td>
 <td width="50%" valign="middle" align="center">
 
 **One control per job**<br>
-Standard and clear, nothing decorative standing in your way.
+Standard and clear controls, one job each, nothing decorative standing in your way.
 
 </td>
 </tr>
