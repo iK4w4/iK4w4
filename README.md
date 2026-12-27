@@ -84,49 +84,49 @@ Per-app network control for Windows. See what uses your internet connection, the
 
 <table width="100%">
 <tr>
-<th align="left" width="18%">App</th>
-<th align="left" width="64%">What it does</th>
-<th align="center" width="18%">Version</th>
+<th align="left" valign="middle" width="18%">App</th>
+<th align="left" valign="middle" width="64%">What it does</th>
+<th align="center" valign="middle" width="18%">Version</th>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/Folio">Folio</a></td>
-<td valign="top">Portable Markdown notes app for Windows. Plain .md files, instant autosave, folders, search, live preview, fully offline.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Folio/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Folio?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Folio latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/Folio">Folio</a></td>
+<td valign="middle">Portable Markdown notes app for Windows. Plain .md files, instant autosave, folders, search, live preview, fully offline.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Folio/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Folio?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Folio latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></td>
-<td valign="top">Offline password manager for Windows. Argon2id and XChaCha20-Poly1305, TOTP codes, generator, vault health audit, one file.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/AetherVault/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherVault?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherVault latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/AetherVault">AetherVault</a></td>
+<td valign="middle">Offline password manager for Windows. Argon2id and XChaCha20-Poly1305, TOTP codes, generator, vault health audit, one file.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherVault/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherVault?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherVault latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
-<td valign="top">Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Pico/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Pico?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Pico latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/Pico">Pico</a></td>
+<td valign="middle">Lightweight portable web browser for Windows. Fast startup, ad blocking built in, no account, no sync, and no telemetry.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Pico/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Pico?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Pico latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
-<td valign="top">Per-app network control for Windows. See what uses your connection, then boost, limit, block, or stop any app in seconds.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Airo/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Airo?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Airo latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/Airo">Airo</a></td>
+<td valign="middle">Per-app network control for Windows. See what uses your connection, then boost, limit, block, or stop any app in seconds.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Airo/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Airo?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Airo latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/Klick">Klick</a></td>
-<td valign="top">Auto clicker for Windows. Precise click timing, human-like randomization, saved click positions, global emergency stop.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Klick/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Klick?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Klick latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/Klick">Klick</a></td>
+<td valign="middle">Auto clicker for Windows. Precise click timing, human-like randomization, saved click positions, global emergency stop.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Klick/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Klick?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Klick latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/AetherMode">AetherMode</a></td>
-<td valign="top">Power mode switcher for Windows laptops and desktops. Maximum and Efficient in one switch, verified apply, backup, rollback.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/AetherMode/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherMode?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherMode latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/AetherMode">AetherMode</a></td>
+<td valign="middle">Power mode switcher for Windows laptops and desktops. Maximum and Efficient in one switch, verified apply, backup, rollback.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/AetherMode/releases"><img src="https://img.shields.io/github/v/release/iK4w4/AetherMode?sort=semver&style=flat-square&label=&color=8b5cf6" alt="AetherMode latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/Calcia">Calcia</a></td>
-<td valign="top">Dental practice management software for Windows. Patient records, appointments, and clinic workflow in one portable app.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/Calcia/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Calcia?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Calcia latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/Calcia">Calcia</a></td>
+<td valign="middle">Dental practice management software for Windows. Patient records, appointments, and clinic workflow in one portable app.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/Calcia/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Calcia?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Calcia latest release"></a></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/iK4w4/mpv-cinema">mpv-cinema</a></td>
-<td valign="top">mpv media player setup for movies, series, and anime on Windows. Speech waveform, upscalers on keys, and easy installer.</td>
-<td align="center" valign="top"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img src="https://img.shields.io/github/v/release/iK4w4/mpv-cinema?sort=semver&style=flat-square&label=&color=8b5cf6" alt="mpv-cinema latest release"></a></td>
+<td valign="middle"><a href="https://github.com/iK4w4/mpv-cinema">mpv-cinema</a></td>
+<td valign="middle">mpv media player setup for movies, series, and anime on Windows. Speech waveform, upscalers on keys, and easy installer.</td>
+<td align="center" valign="middle"><a href="https://github.com/iK4w4/mpv-cinema/releases"><img src="https://img.shields.io/github/v/release/iK4w4/mpv-cinema?sort=semver&style=flat-square&label=&color=8b5cf6" alt="mpv-cinema latest release"></a></td>
 </tr>
 </table>
 
@@ -138,46 +138,46 @@ Modpacks and mods on **Modrinth** and **CurseForge**. Tuned by hand: one mod per
 
 <table width="100%">
 <tr>
-<th align="left" width="24%">Pack</th>
-<th align="left" width="44%">What it is</th>
-<th align="center" width="16%">Modrinth</th>
-<th align="center" width="16%">CurseForge</th>
+<th align="left" valign="middle" width="24%">Pack</th>
+<th align="left" valign="middle" width="44%">What it is</th>
+<th align="center" valign="middle" width="16%">Modrinth</th>
+<th align="center" valign="middle" width="16%">CurseForge</th>
 </tr>
 <tr>
-<td valign="top"><strong>VulkGod</strong></td>
-<td valign="top">Super lightweight optimization pack on Minecraft's built-in Vulkan renderer, settings pre-tuned.</td>
-<td align="center" valign="top"><a href="https://modrinth.com/modpack/vulkgod">Modrinth</a></td>
-<td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/vulkgod">CurseForge</a></td>
+<td valign="middle"><strong>VulkGod</strong></td>
+<td valign="middle">Super lightweight optimization pack on Minecraft's built-in Vulkan renderer, settings pre-tuned.</td>
+<td align="center" valign="middle"><a href="https://modrinth.com/modpack/vulkgod">Modrinth</a></td>
+<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/vulkgod">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="top"><strong>Project Quality</strong></td>
-<td valign="top">Client-side quality pack: shaders, textures, visual mods, and full performance stack, pre-configured.</td>
-<td align="center" valign="top"><a href="https://modrinth.com/modpack/project-quality">Modrinth</a></td>
-<td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/project-quality-plus">CurseForge</a></td>
+<td valign="middle"><strong>Project Quality</strong></td>
+<td valign="middle">Client-side quality pack: shaders, textures, visual mods, and full performance stack, pre-configured.</td>
+<td align="center" valign="middle"><a href="https://modrinth.com/modpack/project-quality">Modrinth</a></td>
+<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-quality-plus">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="top"><strong>Hypixel Skyblock - Vulkan</strong></td>
-<td valign="top">SkyBlock pack on Minecraft's built-in Vulkan renderer, with shader editions and tuned settings.</td>
-<td align="center" valign="top"><a href="https://modrinth.com/modpack/hypixel-skyblock-vulkan">Modrinth</a></td>
-<td align="center" valign="top">—</td>
+<td valign="middle"><strong>Hypixel Skyblock - Vulkan</strong></td>
+<td valign="middle">SkyBlock pack on Minecraft's built-in Vulkan renderer, with shader editions and tuned settings.</td>
+<td align="center" valign="middle"><a href="https://modrinth.com/modpack/hypixel-skyblock-vulkan">Modrinth</a></td>
+<td align="center" valign="middle">—</td>
 </tr>
 <tr>
-<td valign="top"><strong>Project Legacy</strong></td>
-<td valign="top">Balanced client-side pack for Forge 1.8.9: better FPS, cleaner looks, and sharper combat feel.</td>
-<td align="center" valign="top">—</td>
-<td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></td>
+<td valign="middle"><strong>Project Legacy</strong></td>
+<td valign="middle">Balanced client-side pack for Forge 1.8.9: better FPS, cleaner looks, and sharper combat feel.</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-legacy-plus">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="top"><strong>Project Relic</strong></td>
-<td valign="top">Balanced client-side pack for Forge 1.12.2: better FPS, cleaner looks, and sharper combat feel.</td>
-<td align="center" valign="top">—</td>
-<td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></td>
+<td valign="middle"><strong>Project Relic</strong></td>
+<td valign="middle">Balanced client-side pack for Forge 1.12.2: better FPS, cleaner looks, and sharper combat feel.</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/modpacks/project-relic-plus">CurseForge</a></td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Hermes?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Hermes latest release"></a></td>
-<td valign="top">Mod to scrub the sky's time live with your keys, precise to the moment, on your screen only.</td>
-<td align="center" valign="top">—</td>
-<td align="center" valign="top"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
+<td valign="middle"><strong><a href="https://github.com/iK4w4/Hermes">Hermes</a></strong> · <a href="https://github.com/iK4w4/Hermes/releases"><img src="https://img.shields.io/github/v/release/iK4w4/Hermes?sort=semver&style=flat-square&label=&color=8b5cf6" alt="Hermes latest release"></a></td>
+<td valign="middle">Mod to scrub the sky's time live with your keys, precise to the moment, on your screen only.</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></td>
 </tr>
 </table>
 
