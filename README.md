@@ -125,9 +125,9 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 
 ---
 
-## Minecraft mods and modpacks
+## Minecraft mods, plugins and modpacks
 
-<p align="center">Modpacks and mods on <strong>Modrinth</strong> and <strong>CurseForge</strong>. Tuned by hand: one mod per job, no overlap, settings pre-done.</p>
+<p align="center">Modpacks, mods and server plugins on <strong>Modrinth</strong> and <strong>CurseForge</strong>. Tuned by hand: one mod per job, no overlap, settings pre-done.</p>
 
 <table width="100%" align="center">
 <tr>
@@ -171,6 +171,12 @@ I build portable Windows apps: a Markdown notes app, an offline password manager
 <td align="center" valign="middle"><p align="center">Scrub sky time live with keys, screen only.</p></td>
 <td align="center" valign="middle"><p align="center">—</p></td>
 <td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/hermes-time">CurseForge</a></p></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><p align="center"><strong><a href="https://github.com/iK4w4/Lotus">Lotus</a></strong> &middot; <a href="https://github.com/iK4w4/Lotus/releases"><img align="absmiddle" src="https://badgen.net/github/tag/iK4w4/Lotus?label=&amp;color=8b5cf6&amp;cache=3600" alt="Lotus latest release"></a></p></td>
+<td align="center" valign="middle"><p align="center">SkyBlock-style server suite: economy, skills, shop, pets and quests in ten linked modules for Paper, Fabric and NeoForge.</p></td>
+<td align="center" valign="middle"><p align="center">—</p></td>
+<td align="center" valign="middle"><p align="center"><a href="https://www.curseforge.com/minecraft/bukkit-plugins/lotus">CurseForge</a></p></td>
 </tr>
 </table>
 
